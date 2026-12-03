@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+.venv
+**/__pycache__
+data
+models
+logs
+uploads
+testLog
+pip-cache
+*.joblib
+*.pkl
+*.pem
+*.key
+*.ppk
