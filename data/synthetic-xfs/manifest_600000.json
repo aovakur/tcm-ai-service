@@ -1,0 +1,13 @@
+{
+  "source": "synthetic",
+  "seed": 123,
+  "terminals": 51,
+  "uid_range": [
+    600000,
+    600050
+  ],
+  "logs_per_terminal": 1000,
+  "events": 51000,
+  "generator_version": 2,
+  "notice": "Invented XFS-like trace format for terminals 600000-600050; not a vendor trace or real failure dataset."
+}

@@ -9,7 +9,10 @@ __pycache__/
 .test-deps/
 .coverage
 htmlcov/
-data/
+data/synthetic-xfs/
+!data/synthetic-xfs/events_600000.jsonl
+!data/synthetic-xfs/manifest_600000.json
+!data/synthetic-xfs/600*.xfs.txt
 models/
 logs/
 uploads/

@@ -1,0 +1,1000 @@
+2025-06-01T00:02:33+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=181.6
+2025-06-01T00:48:57+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=70.1
+2025-06-01T01:14:28+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=67.3
+2025-06-01T01:16:11+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=122.9
+2025-06-01T01:30:36+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=169.0
+2025-06-01T01:34:54+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=176.0
+2025-06-01T04:26:28+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=65.0
+2025-06-01T04:43:23+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=107.4
+2025-06-01T05:58:18+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=47.8
+2025-06-01T06:29:35+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=87.2
+2025-06-01T06:32:50+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=60.5
+2025-06-01T06:33:49+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=114.6
+2025-06-01T07:44:30+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=102.3
+2025-06-01T08:13:12+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=138.2
+2025-06-01T08:37:14+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=69.7
+2025-06-01T08:42:50+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=177.3
+2025-06-01T09:13:50+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=97.8
+2025-06-01T10:08:34+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=91.2
+2025-06-01T10:13:55+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=127.2
+2025-06-01T11:30:59+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=89.5
+2025-06-01T12:12:21+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=117.9
+2025-06-01T13:03:46+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=129.0
+2025-06-01T14:03:24+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=149.6
+2025-06-01T14:18:10+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=138.8
+2025-06-01T14:32:47+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=103.1
+2025-06-01T14:33:25+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=149.0
+2025-06-01T15:09:15+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=113.5
+2025-06-01T17:47:11+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=58.8
+2025-06-01T19:39:07+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=93.3
+2025-06-01T20:02:12+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=101.0
+2025-06-01T20:05:06+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=99.5
+2025-06-01T20:17:56+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=108.0
+2025-06-01T20:52:06+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=65.9
+2025-06-01T22:41:54+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=154.8
+2025-06-01T22:46:20+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=11.8
+2025-06-01T22:50:23+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=174.6
+2025-06-01T23:25:55+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=107.7
+2025-06-02T01:45:33+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=48.8
+2025-06-02T02:36:15+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=59.3
+2025-06-02T03:04:04+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=110.4
+2025-06-02T03:38:00+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=109.8
+2025-06-02T03:42:33+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=108.9
+2025-06-02T04:13:02+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=65.2
+2025-06-02T04:15:53+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=110.9
+2025-06-02T05:01:12+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=82.8
+2025-06-02T05:59:32+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=174.8
+2025-06-02T06:47:51+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=86.5
+2025-06-02T07:57:15+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=100.9
+2025-06-02T08:57:31+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=179.1
+2025-06-02T09:17:34+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=137.3
+2025-06-02T09:30:56+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=113.9
+2025-06-02T09:46:40+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=72.9
+2025-06-02T12:11:40+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=177.1
+2025-06-02T12:17:22+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=102.4
+2025-06-02T13:36:49+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=136.5
+2025-06-02T14:01:31+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=126.9
+2025-06-02T14:35:55+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=141.6
+2025-06-02T14:57:48+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=97.0
+2025-06-02T18:48:24+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=189.3
+2025-06-02T19:05:45+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=94.3
+2025-06-02T19:13:27+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=131.2
+2025-06-02T20:27:06+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=27.3
+2025-06-02T20:33:01+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=78.6
+2025-06-02T20:43:19+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=50.9
+2025-06-02T22:27:39+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=100.0
+2025-06-02T23:28:09+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=141.3
+2025-06-02T23:37:37+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=110.1
+2025-06-03T00:32:56+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=176.2
+2025-06-03T02:00:40+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=82.2
+2025-06-03T02:46:47+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=104.8
+2025-06-03T03:05:49+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=102.4
+2025-06-03T03:24:39+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=96.5
+2025-06-03T03:34:44+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=94.5
+2025-06-03T03:49:45+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=167.5
+2025-06-03T05:24:55+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=162.3
+2025-06-03T05:37:13+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=192.2
+2025-06-03T05:58:34+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=95.2
+2025-06-03T06:54:59+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=146.9
+2025-06-03T07:08:27+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=131.6
+2025-06-03T07:21:22+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=136.6
+2025-06-03T08:54:41+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=153.5
+2025-06-03T09:24:24+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=87.5
+2025-06-03T11:21:03+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=112.9
+2025-06-03T13:19:34+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=183.6
+2025-06-03T13:51:49+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=72.4
+2025-06-03T15:35:48+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=64.4
+2025-06-03T15:44:40+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=82.7
+2025-06-03T16:05:17+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=82.0
+2025-06-03T16:09:58+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=117.9
+2025-06-03T17:12:38+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=84.4
+2025-06-03T17:35:21+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=47.8
+2025-06-03T18:30:14+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=97.1
+2025-06-03T18:40:56+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=101.2
+2025-06-03T19:32:22+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=147.4
+2025-06-03T21:06:30+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=135.7
+2025-06-03T22:53:02+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=74.6
+2025-06-03T23:15:12+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=76.6
+2025-06-03T23:56:44+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=39.6
+2025-06-04T00:45:34+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=156.0
+2025-06-04T01:36:08+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=58.2
+2025-06-04T02:07:48+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=76.0
+2025-06-04T02:17:58+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=103.8
+2025-06-04T04:12:21+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=68.0
+2025-06-04T04:49:27+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=111.1
+2025-06-04T04:55:55+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=111.8
+2025-06-04T06:27:51+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=125.4
+2025-06-04T06:29:43+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=135.3
+2025-06-04T07:01:36+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=115.5
+2025-06-04T07:48:59+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=74.0
+2025-06-04T07:55:07+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=98.2
+2025-06-04T08:00:31+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=173.6
+2025-06-04T08:48:00+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=90.4
+2025-06-04T09:26:33+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=113.6
+2025-06-04T09:29:41+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=30.6
+2025-06-04T09:50:29+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=89.9
+2025-06-04T10:46:20+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=124.0
+2025-06-04T10:52:15+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=74.5
+2025-06-04T11:35:58+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=97.1
+2025-06-04T12:08:22+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=126.1
+2025-06-04T12:40:10+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=146.1
+2025-06-04T14:19:43+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=84.0
+2025-06-04T15:10:35+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=159.4
+2025-06-04T16:16:49+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=78.0
+2025-06-04T16:22:07+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=94.0
+2025-06-04T16:35:15+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=112.5
+2025-06-04T17:57:27+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=106.7
+2025-06-04T17:57:40+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=115.6
+2025-06-04T18:40:42+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=154.5
+2025-06-04T20:23:29+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=158.0
+2025-06-04T21:06:02+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=141.2
+2025-06-04T21:10:06+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=75.3
+2025-06-04T21:21:39+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=130.4
+2025-06-04T22:01:16+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=120.7
+2025-06-05T00:04:18+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=107.1
+2025-06-05T00:34:34+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=32.0
+2025-06-05T00:52:17+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=164.9
+2025-06-05T01:17:20+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=153.9
+2025-06-05T01:25:33+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=101.9
+2025-06-05T03:39:39+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=96.7
+2025-06-05T03:58:34+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=64.1
+2025-06-05T04:00:52+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=126.0
+2025-06-05T04:06:41+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=101.2
+2025-06-05T05:39:27+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=206.0
+2025-06-05T06:42:09+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=174.6
+2025-06-05T06:43:50+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=113.1
+2025-06-05T08:14:24+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=128.7
+2025-06-05T09:12:53+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=144.1
+2025-06-05T10:01:00+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=102.9
+2025-06-05T10:10:28+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=118.6
+2025-06-05T10:14:13+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=43.4
+2025-06-05T10:21:39+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=125.2
+2025-06-05T11:12:22+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=127.2
+2025-06-05T11:13:35+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=63.7
+2025-06-05T11:22:20+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=67.7
+2025-06-05T12:46:19+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=146.2
+2025-06-05T12:56:16+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=190.5
+2025-06-05T13:37:23+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=156.4
+2025-06-05T13:41:52+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=63.4
+2025-06-05T13:50:08+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=94.1
+2025-06-05T14:11:47+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=73.7
+2025-06-05T14:14:17+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=90.5
+2025-06-05T15:37:50+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=141.5
+2025-06-05T15:46:59+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=135.5
+2025-06-05T17:04:34+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=88.8
+2025-06-05T17:27:12+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=116.2
+2025-06-05T17:32:03+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=157.5
+2025-06-05T18:29:32+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.9
+2025-06-05T18:31:34+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=124.2
+2025-06-05T19:03:46+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=112.9
+2025-06-05T19:37:38+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=97.0
+2025-06-05T19:48:35+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=128.5
+2025-06-05T20:08:29+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=134.9
+2025-06-05T20:46:44+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=123.7
+2025-06-05T22:15:32+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=195.0
+2025-06-05T22:35:58+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=122.4
+2025-06-05T22:54:25+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=120.7
+2025-06-05T23:53:59+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=166.9
+2025-06-06T00:29:40+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=73.6
+2025-06-06T00:55:47+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=91.8
+2025-06-06T01:01:23+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=29.9
+2025-06-06T05:33:10+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=150.9
+2025-06-06T05:51:34+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=70.1
+2025-06-06T06:00:55+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=102.3
+2025-06-06T06:37:30+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=135.0
+2025-06-06T07:04:24+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=137.7
+2025-06-06T07:38:02+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=132.6
+2025-06-06T07:44:05+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=96.4
+2025-06-06T08:01:15+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=153.9
+2025-06-06T08:19:10+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=131.6
+2025-06-06T09:21:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=146.7
+2025-06-06T10:40:51+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.9
+2025-06-06T11:30:33+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=79.5
+2025-06-06T12:08:26+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=82.3
+2025-06-06T12:16:38+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=123.3
+2025-06-06T12:59:32+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=95.1
+2025-06-06T13:05:29+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=75.5
+2025-06-06T13:06:42+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=98.0
+2025-06-06T13:45:29+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=99.6
+2025-06-06T13:56:55+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=70.0
+2025-06-06T14:05:20+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=148.0
+2025-06-06T14:21:57+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=65.2
+2025-06-06T14:39:20+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=126.6
+2025-06-06T16:08:27+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=120.4
+2025-06-06T16:50:11+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=56.6
+2025-06-06T16:54:24+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=114.6
+2025-06-06T16:58:45+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=150.6
+2025-06-06T18:39:02+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=88.9
+2025-06-06T19:11:53+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=57.0
+2025-06-06T19:32:29+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=83.9
+2025-06-06T19:38:35+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=71.4
+2025-06-06T21:25:55+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=137.4
+2025-06-06T21:46:51+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=55.2
+2025-06-06T21:49:17+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=141.9
+2025-06-06T22:01:26+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=119.8
+2025-06-07T00:15:31+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=75.9
+2025-06-07T01:40:16+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=107.1
+2025-06-07T02:05:52+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=79.4
+2025-06-07T02:24:45+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=120.5
+2025-06-07T03:43:36+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=76.5
+2025-06-07T04:33:15+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=137.7
+2025-06-07T04:42:38+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=107.4
+2025-06-07T04:48:22+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=111.3
+2025-06-07T05:50:21+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=103.9
+2025-06-07T06:01:12+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=104.4
+2025-06-07T10:02:44+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=141.5
+2025-06-07T10:04:32+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=83.0
+2025-06-07T10:40:38+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=121.3
+2025-06-07T11:05:55+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=128.9
+2025-06-07T11:22:02+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=90.3
+2025-06-07T11:38:35+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=61.2
+2025-06-07T12:27:37+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=98.5
+2025-06-07T12:28:29+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=61.6
+2025-06-07T13:04:31+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=64.3
+2025-06-07T13:39:15+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=108.7
+2025-06-07T13:39:57+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=140.6
+2025-06-07T14:33:43+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=101.0
+2025-06-07T16:32:49+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=143.9
+2025-06-07T16:42:24+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=65.8
+2025-06-07T16:51:45+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=95.1
+2025-06-07T18:30:10+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=116.4
+2025-06-07T19:10:41+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=90.7
+2025-06-07T20:42:18+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=60.8
+2025-06-07T23:02:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=141.4
+2025-06-08T00:14:46+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=89.1
+2025-06-08T01:02:53+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=68.5
+2025-06-08T01:16:03+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=99.8
+2025-06-08T03:23:56+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=120.9
+2025-06-08T03:49:59+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=132.4
+2025-06-08T04:44:02+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=167.4
+2025-06-08T05:42:51+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=103.2
+2025-06-08T06:24:09+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=149.4
+2025-06-08T07:40:53+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=108.8
+2025-06-08T07:59:16+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.5
+2025-06-08T08:52:24+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=91.7
+2025-06-08T09:00:02+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=62.1
+2025-06-08T09:13:43+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=177.7
+2025-06-08T10:15:25+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=176.8
+2025-06-08T10:57:06+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=86.9
+2025-06-08T11:44:26+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=114.2
+2025-06-08T12:17:29+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=81.8
+2025-06-08T13:03:47+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=56.9
+2025-06-08T13:50:03+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=157.6
+2025-06-08T14:29:29+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=44.6
+2025-06-08T14:29:39+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=164.9
+2025-06-08T15:13:30+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=90.3
+2025-06-08T16:02:26+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=137.8
+2025-06-08T16:43:18+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=170.8
+2025-06-08T19:43:45+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=120.6
+2025-06-08T21:09:45+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=80.4
+2025-06-08T22:35:09+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=95.8
+2025-06-08T23:12:26+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=43.0
+2025-06-08T23:26:54+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=98.9
+2025-06-09T00:57:35+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=68.3
+2025-06-09T01:32:06+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=65.7
+2025-06-09T01:54:04+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=95.9
+2025-06-09T03:01:36+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=70.6
+2025-06-09T03:23:06+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=87.7
+2025-06-09T04:51:54+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=179.1
+2025-06-09T05:03:44+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=102.3
+2025-06-09T05:06:32+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=102.2
+2025-06-09T06:14:28+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=91.9
+2025-06-09T07:50:26+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=153.3
+2025-06-09T08:50:30+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=85.9
+2025-06-09T08:51:08+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=93.5
+2025-06-09T10:22:59+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=73.5
+2025-06-09T10:23:40+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=137.7
+2025-06-09T11:24:48+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=58.1
+2025-06-09T12:43:38+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=112.8
+2025-06-09T12:46:25+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=224.9
+2025-06-09T12:56:09+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=86.9
+2025-06-09T13:58:54+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=131.9
+2025-06-09T14:10:29+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=79.9
+2025-06-09T14:34:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=138.0
+2025-06-09T15:02:36+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=100.8
+2025-06-09T15:16:52+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=81.2
+2025-06-09T15:37:50+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=100.9
+2025-06-09T16:23:11+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=86.4
+2025-06-09T16:55:09+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=99.4
+2025-06-09T17:25:14+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=162.5
+2025-06-09T17:43:47+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=178.7
+2025-06-09T18:18:16+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=37.5
+2025-06-09T18:38:41+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=174.5
+2025-06-09T21:43:20+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=143.3
+2025-06-10T00:06:25+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=48.1
+2025-06-10T00:09:17+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=96.2
+2025-06-10T00:30:12+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=96.1
+2025-06-10T00:34:03+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=103.1
+2025-06-10T00:37:03+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=40.2
+2025-06-10T02:02:43+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=125.8
+2025-06-10T02:09:56+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=42.6
+2025-06-10T04:03:32+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=89.8
+2025-06-10T04:36:03+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=64.4
+2025-06-10T04:49:25+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=154.0
+2025-06-10T05:37:39+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=86.4
+2025-06-10T06:06:33+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=47.4
+2025-06-10T06:46:45+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=119.9
+2025-06-10T07:22:55+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=71.7
+2025-06-10T08:25:44+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=120.0
+2025-06-10T08:30:19+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=150.5
+2025-06-10T08:54:24+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=159.4
+2025-06-10T09:20:26+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=51.4
+2025-06-10T11:51:40+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=92.0
+2025-06-10T12:33:39+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=56.0
+2025-06-10T12:33:50+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=150.8
+2025-06-10T12:56:29+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=122.1
+2025-06-10T13:23:09+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=149.1
+2025-06-10T13:31:15+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=173.1
+2025-06-10T14:33:58+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.3
+2025-06-10T14:38:50+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=77.9
+2025-06-10T15:14:15+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=127.5
+2025-06-10T17:02:00+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=80.4
+2025-06-10T17:06:48+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=60.0
+2025-06-10T17:29:40+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=63.9
+2025-06-10T17:30:16+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=92.9
+2025-06-10T18:53:07+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=48.3
+2025-06-10T19:00:33+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=74.6
+2025-06-10T19:25:13+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=112.5
+2025-06-10T19:49:26+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=105.8
+2025-06-10T20:18:40+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=105.7
+2025-06-10T21:56:30+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=194.3
+2025-06-10T22:06:53+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=46.8
+2025-06-10T22:50:28+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=95.3
+2025-06-10T23:39:41+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=81.2
+2025-06-11T00:24:55+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=114.7
+2025-06-11T00:26:29+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=33.8
+2025-06-11T00:37:46+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=78.6
+2025-06-11T01:53:39+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=79.2
+2025-06-11T02:04:57+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=105.3
+2025-06-11T02:44:30+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=53.4
+2025-06-11T02:49:06+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=123.8
+2025-06-11T03:09:51+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=99.6
+2025-06-11T03:12:24+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=57.8
+2025-06-11T04:19:31+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=96.1
+2025-06-11T05:32:12+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=91.4
+2025-06-11T06:04:51+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=77.5
+2025-06-11T06:31:29+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=59.9
+2025-06-11T07:09:57+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=62.2
+2025-06-11T08:34:27+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=86.9
+2025-06-11T08:49:12+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=109.5
+2025-06-11T08:54:46+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=122.3
+2025-06-11T09:01:06+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=93.9
+2025-06-11T10:07:32+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=42.4
+2025-06-11T10:41:52+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=177.4
+2025-06-11T11:10:26+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=191.6
+2025-06-11T11:12:47+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=170.3
+2025-06-11T11:21:39+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=79.1
+2025-06-11T11:55:46+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=132.6
+2025-06-11T12:02:53+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=119.9
+2025-06-11T12:50:39+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=103.2
+2025-06-11T13:10:08+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=131.0
+2025-06-11T14:56:49+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=97.5
+2025-06-11T15:19:31+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=85.9
+2025-06-11T17:02:35+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=91.7
+2025-06-11T17:03:08+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=155.1
+2025-06-11T18:38:14+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=58.3
+2025-06-11T18:40:06+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=127.6
+2025-06-11T19:24:07+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=73.6
+2025-06-11T19:26:41+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=38.8
+2025-06-11T20:52:56+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=80.1
+2025-06-11T21:00:08+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=53.2
+2025-06-11T22:26:21+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=71.5
+2025-06-11T23:26:31+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=61.3
+2025-06-11T23:29:47+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=36.6
+2025-06-11T23:43:09+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=75.4
+2025-06-11T23:43:35+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=129.2
+2025-06-11T23:46:56+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=48.1
+2025-06-11T23:55:55+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=92.4
+2025-06-11T23:56:42+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=32.4
+2025-06-12T00:23:24+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=122.4
+2025-06-12T02:21:13+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=43.1
+2025-06-12T02:36:16+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=67.1
+2025-06-12T02:36:27+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=97.9
+2025-06-12T04:49:12+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=96.5
+2025-06-12T05:12:31+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=40.8
+2025-06-12T05:45:01+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=148.8
+2025-06-12T06:52:02+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=56.1
+2025-06-12T08:25:37+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=91.5
+2025-06-12T08:31:14+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=1.0
+2025-06-12T08:45:00+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=61.4
+2025-06-12T08:54:52+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=151.9
+2025-06-12T09:33:22+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=138.5
+2025-06-12T09:38:08+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=92.8
+2025-06-12T09:58:56+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=49.3
+2025-06-12T10:13:02+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=104.1
+2025-06-12T10:36:42+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=94.1
+2025-06-12T11:18:55+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=140.1
+2025-06-12T12:19:18+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=86.8
+2025-06-12T13:32:51+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=167.3
+2025-06-12T14:25:14+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=69.2
+2025-06-12T14:35:06+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=54.4
+2025-06-12T14:37:14+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=103.4
+2025-06-12T16:51:04+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=79.0
+2025-06-12T16:55:05+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=125.2
+2025-06-12T16:55:46+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=135.5
+2025-06-12T17:12:04+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=75.2
+2025-06-12T17:57:22+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=150.7
+2025-06-12T18:32:29+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=161.4
+2025-06-12T18:57:36+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=80.3
+2025-06-12T20:57:11+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=116.2
+2025-06-12T21:01:48+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=120.7
+2025-06-12T21:39:18+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=56.6
+2025-06-12T22:48:21+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=81.5
+2025-06-12T23:30:43+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=56.0
+2025-06-13T00:33:51+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=121.8
+2025-06-13T02:02:36+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=77.6
+2025-06-13T02:52:52+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=52.4
+2025-06-13T03:02:53+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=92.2
+2025-06-13T03:54:12+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=139.7
+2025-06-13T06:26:56+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=62.6
+2025-06-13T06:35:14+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=105.8
+2025-06-13T07:43:12+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=75.9
+2025-06-13T07:56:12+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=72.9
+2025-06-13T08:56:49+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=96.1
+2025-06-13T10:19:12+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=91.8
+2025-06-13T10:51:23+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=112.6
+2025-06-13T11:22:45+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=60.3
+2025-06-13T11:43:49+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=67.1
+2025-06-13T13:09:49+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=183.1
+2025-06-13T13:23:54+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=133.2
+2025-06-13T13:28:51+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=77.1
+2025-06-13T13:30:46+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=150.0
+2025-06-13T14:25:06+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=159.1
+2025-06-13T16:01:13+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=113.7
+2025-06-13T16:06:59+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=101.0
+2025-06-13T17:29:55+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=86.8
+2025-06-13T18:23:01+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=102.4
+2025-06-13T19:59:58+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=85.8
+2025-06-13T20:47:34+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=116.9
+2025-06-13T21:34:27+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=70.4
+2025-06-13T21:57:03+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=94.5
+2025-06-13T22:25:40+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=150.5
+2025-06-13T22:34:49+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=48.6
+2025-06-13T23:07:57+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=107.7
+2025-06-13T23:34:09+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=168.2
+2025-06-13T23:44:06+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=65.4
+2025-06-14T01:49:31+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=144.0
+2025-06-14T02:32:39+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=74.2
+2025-06-14T02:43:21+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=111.9
+2025-06-14T03:49:00+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=82.8
+2025-06-14T03:52:05+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=179.2
+2025-06-14T06:06:21+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=125.8
+2025-06-14T06:09:05+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=120.5
+2025-06-14T06:09:31+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=184.3
+2025-06-14T07:19:18+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.1
+2025-06-14T08:27:57+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=139.1
+2025-06-14T09:39:49+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=134.1
+2025-06-14T10:36:57+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=124.8
+2025-06-14T10:37:15+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=154.2
+2025-06-14T11:24:28+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=116.3
+2025-06-14T11:51:03+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=85.5
+2025-06-14T12:39:43+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=97.9
+2025-06-14T13:38:11+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=81.6
+2025-06-14T14:09:36+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=113.0
+2025-06-14T14:12:17+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=79.8
+2025-06-14T14:29:25+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=167.4
+2025-06-14T14:38:23+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=73.9
+2025-06-14T14:57:09+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=173.8
+2025-06-14T15:32:29+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=90.3
+2025-06-14T19:10:40+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=159.6
+2025-06-14T19:35:38+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=128.5
+2025-06-14T19:40:07+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=76.3
+2025-06-14T20:07:50+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=75.6
+2025-06-14T20:15:09+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=122.2
+2025-06-14T20:43:30+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=100.7
+2025-06-14T20:56:36+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=170.5
+2025-06-14T22:40:29+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=73.7
+2025-06-14T23:18:46+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=34.7
+2025-06-15T00:13:49+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.7
+2025-06-15T01:22:14+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=101.7
+2025-06-15T01:27:50+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=103.4
+2025-06-15T02:23:00+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=97.6
+2025-06-15T02:29:32+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=75.0
+2025-06-15T03:12:53+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=48.4
+2025-06-15T05:22:50+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=68.7
+2025-06-15T05:24:08+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=173.8
+2025-06-15T05:27:15+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=207.1
+2025-06-15T06:18:02+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=82.1
+2025-06-15T06:32:16+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=69.7
+2025-06-15T07:27:24+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=46.5
+2025-06-15T08:59:32+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=120.7
+2025-06-15T10:53:08+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=98.7
+2025-06-15T12:00:13+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=90.3
+2025-06-15T14:18:06+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=112.4
+2025-06-15T15:10:47+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=92.4
+2025-06-15T15:28:16+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=105.2
+2025-06-15T15:39:12+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=163.6
+2025-06-15T16:46:23+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=186.1
+2025-06-15T19:37:50+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=103.8
+2025-06-15T20:56:44+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=76.2
+2025-06-15T21:01:16+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=127.6
+2025-06-15T21:35:07+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=87.4
+2025-06-15T21:35:43+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=168.3
+2025-06-15T22:19:15+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=187.7
+2025-06-15T22:36:25+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=36.0
+2025-06-16T00:21:14+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=93.0
+2025-06-16T00:29:36+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=57.4
+2025-06-16T00:48:38+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=88.1
+2025-06-16T01:28:25+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=87.6
+2025-06-16T03:23:10+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=46.2
+2025-06-16T04:51:58+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=158.8
+2025-06-16T05:13:24+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=79.3
+2025-06-16T05:15:32+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=78.1
+2025-06-16T05:34:27+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=59.2
+2025-06-16T07:56:26+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=85.3
+2025-06-16T08:07:11+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=135.1
+2025-06-16T09:40:48+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=100.8
+2025-06-16T10:23:01+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=137.2
+2025-06-16T10:24:55+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=131.2
+2025-06-16T10:37:11+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=105.6
+2025-06-16T11:10:02+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=66.2
+2025-06-16T11:48:26+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=149.8
+2025-06-16T11:52:10+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=106.9
+2025-06-16T11:52:47+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=169.8
+2025-06-16T11:54:18+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=69.7
+2025-06-16T12:31:25+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=79.1
+2025-06-16T13:50:12+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=144.6
+2025-06-16T14:11:59+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=70.3
+2025-06-16T14:35:11+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=72.4
+2025-06-16T15:42:24+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=120.2
+2025-06-16T16:45:35+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=122.5
+2025-06-16T17:04:07+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=145.1
+2025-06-16T17:25:07+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=63.3
+2025-06-16T17:59:41+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=156.8
+2025-06-16T18:32:11+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=99.6
+2025-06-16T18:53:07+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=26.7
+2025-06-16T19:18:30+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=64.0
+2025-06-16T20:08:40+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=53.4
+2025-06-16T20:27:44+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=152.5
+2025-06-16T23:30:29+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=92.4
+2025-06-16T23:38:49+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=85.0
+2025-06-16T23:49:08+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=79.4
+2025-06-17T02:09:31+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=127.8
+2025-06-17T02:20:22+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=117.6
+2025-06-17T02:23:17+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=87.5
+2025-06-17T02:39:55+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=90.6
+2025-06-17T03:09:18+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=116.0
+2025-06-17T03:13:30+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=193.4
+2025-06-17T04:13:17+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=112.2
+2025-06-17T04:20:43+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=115.0
+2025-06-17T04:40:47+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=63.4
+2025-06-17T05:12:59+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=81.8
+2025-06-17T08:04:42+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=66.2
+2025-06-17T08:36:57+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=94.8
+2025-06-17T08:56:30+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=122.4
+2025-06-17T08:59:38+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=190.1
+2025-06-17T09:20:56+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=143.0
+2025-06-17T09:21:27+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=75.7
+2025-06-17T09:35:42+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=74.9
+2025-06-17T13:31:05+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=200.6
+2025-06-17T13:55:44+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=105.1
+2025-06-17T14:12:09+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=58.8
+2025-06-17T14:26:07+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=111.1
+2025-06-17T14:40:05+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=37.4
+2025-06-17T15:03:08+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=154.9
+2025-06-17T15:18:54+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=104.6
+2025-06-17T15:57:14+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=205.2
+2025-06-17T16:02:38+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=146.8
+2025-06-17T16:09:14+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=70.8
+2025-06-17T16:49:43+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=90.7
+2025-06-17T17:43:19+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=124.9
+2025-06-17T17:47:55+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=123.8
+2025-06-17T19:39:08+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=65.5
+2025-06-17T19:53:04+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=165.4
+2025-06-17T21:00:39+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=185.1
+2025-06-17T23:08:02+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=125.9
+2025-06-17T23:44:05+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=49.3
+2025-06-18T03:06:37+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=87.4
+2025-06-18T03:27:03+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=58.9
+2025-06-18T03:56:50+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=35.6
+2025-06-18T04:08:25+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=93.6
+2025-06-18T04:32:28+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=84.3
+2025-06-18T04:42:01+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=148.3
+2025-06-18T04:59:07+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=62.6
+2025-06-18T06:01:04+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=72.9
+2025-06-18T06:35:56+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=54.6
+2025-06-18T08:10:45+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=98.0
+2025-06-18T08:42:40+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=108.0
+2025-06-18T09:23:15+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=73.0
+2025-06-18T09:32:26+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=88.7
+2025-06-18T11:38:36+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=153.0
+2025-06-18T12:23:06+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=110.3
+2025-06-18T12:57:52+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=91.4
+2025-06-18T13:07:39+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=97.6
+2025-06-18T13:22:54+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=129.3
+2025-06-18T13:23:11+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=99.9
+2025-06-18T13:24:42+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=135.2
+2025-06-18T14:05:21+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=95.9
+2025-06-18T14:09:32+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=72.3
+2025-06-18T14:15:59+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=144.1
+2025-06-18T14:54:10+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=134.4
+2025-06-18T15:00:25+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=121.3
+2025-06-18T15:44:04+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=154.3
+2025-06-18T15:47:55+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=90.5
+2025-06-18T16:40:30+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=98.8
+2025-06-18T17:09:58+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=104.1
+2025-06-18T18:12:55+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=114.9
+2025-06-18T18:25:38+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=71.5
+2025-06-18T18:58:37+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=71.8
+2025-06-18T19:48:14+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=114.6
+2025-06-18T19:50:27+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=101.0
+2025-06-18T20:35:37+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=119.8
+2025-06-18T21:10:28+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=95.9
+2025-06-18T21:13:52+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=140.2
+2025-06-18T21:23:43+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=71.7
+2025-06-19T01:26:35+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=104.3
+2025-06-19T02:57:24+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=137.1
+2025-06-19T04:19:10+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=52.5
+2025-06-19T04:43:54+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=89.6
+2025-06-19T05:07:09+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=56.4
+2025-06-19T05:34:43+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=193.5
+2025-06-19T05:58:31+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=47.4
+2025-06-19T06:41:27+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=65.9
+2025-06-19T06:44:49+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=100.2
+2025-06-19T07:57:45+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=90.4
+2025-06-19T08:22:59+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=75.9
+2025-06-19T09:38:38+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=68.0
+2025-06-19T10:24:40+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=139.4
+2025-06-19T12:10:18+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=114.7
+2025-06-19T12:21:53+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=148.6
+2025-06-19T15:05:16+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=212.1
+2025-06-19T16:19:38+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=112.8
+2025-06-19T16:39:03+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=93.0
+2025-06-19T17:13:25+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=105.8
+2025-06-19T17:38:29+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=62.0
+2025-06-19T17:50:51+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=90.3
+2025-06-19T19:03:42+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=78.9
+2025-06-19T19:38:23+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=62.2
+2025-06-19T21:09:30+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=105.3
+2025-06-19T22:11:59+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=177.6
+2025-06-19T22:19:01+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=70.0
+2025-06-19T23:03:17+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=121.3
+2025-06-19T23:08:38+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=92.8
+2025-06-19T23:08:39+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=54.4
+2025-06-19T23:18:25+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=78.9
+2025-06-20T00:45:57+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=115.8
+2025-06-20T01:18:52+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=162.8
+2025-06-20T01:40:39+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=88.6
+2025-06-20T02:38:49+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=57.9
+2025-06-20T04:38:44+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=94.0
+2025-06-20T05:09:33+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=162.2
+2025-06-20T06:06:23+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=36.9
+2025-06-20T06:40:45+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=124.1
+2025-06-20T06:44:18+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=139.4
+2025-06-20T07:17:51+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=127.4
+2025-06-20T07:38:54+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=104.9
+2025-06-20T07:42:05+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=75.6
+2025-06-20T10:51:23+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=120.9
+2025-06-20T11:51:12+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=120.8
+2025-06-20T12:03:37+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=112.6
+2025-06-20T13:50:23+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=99.3
+2025-06-20T13:58:06+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=52.6
+2025-06-20T14:24:00+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=87.0
+2025-06-20T14:42:32+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=125.6
+2025-06-20T15:05:29+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=69.8
+2025-06-20T15:35:51+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=99.1
+2025-06-20T16:04:12+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=86.6
+2025-06-20T16:28:30+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=142.2
+2025-06-20T16:52:30+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=64.4
+2025-06-20T17:00:28+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=119.1
+2025-06-20T17:16:30+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=101.9
+2025-06-20T18:17:40+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=71.6
+2025-06-20T18:24:40+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=168.5
+2025-06-20T19:11:40+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=93.6
+2025-06-20T19:43:20+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=164.6
+2025-06-20T20:30:22+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=101.1
+2025-06-20T20:45:12+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=118.2
+2025-06-20T20:49:42+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=74.0
+2025-06-20T21:46:36+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=75.0
+2025-06-20T22:14:33+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=141.0
+2025-06-21T03:11:22+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=104.9
+2025-06-21T03:18:43+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=118.1
+2025-06-21T04:34:48+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=39.7
+2025-06-21T04:58:33+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=43.4
+2025-06-21T05:47:41+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=78.4
+2025-06-21T06:18:13+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=53.6
+2025-06-21T07:06:42+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=93.3
+2025-06-21T07:57:31+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=57.3
+2025-06-21T08:33:41+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=107.2
+2025-06-21T08:34:59+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=79.0
+2025-06-21T08:58:44+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=97.5
+2025-06-21T09:13:09+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=140.5
+2025-06-21T11:12:26+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=67.1
+2025-06-21T12:03:21+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=134.6
+2025-06-21T13:00:33+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=59.7
+2025-06-21T13:14:35+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=144.7
+2025-06-21T13:20:33+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=137.9
+2025-06-21T15:06:18+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=45.1
+2025-06-21T16:13:38+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=97.1
+2025-06-21T17:23:55+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=109.8
+2025-06-21T17:35:39+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=76.6
+2025-06-21T17:53:51+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=92.8
+2025-06-21T18:54:40+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=86.8
+2025-06-21T20:09:54+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=95.2
+2025-06-21T20:41:22+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=83.9
+2025-06-21T21:13:39+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=180.0
+2025-06-21T22:15:22+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=59.8
+2025-06-21T22:33:53+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=75.7
+2025-06-22T00:23:19+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=75.4
+2025-06-22T01:31:14+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=99.9
+2025-06-22T02:33:10+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=53.5
+2025-06-22T03:43:34+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=134.6
+2025-06-22T04:42:40+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=112.1
+2025-06-22T05:08:28+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=46.1
+2025-06-22T05:20:15+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=129.6
+2025-06-22T05:26:43+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=93.0
+2025-06-22T06:06:32+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=143.2
+2025-06-22T06:43:21+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=95.9
+2025-06-22T07:00:44+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=161.3
+2025-06-22T08:42:30+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=54.4
+2025-06-22T09:00:07+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=131.8
+2025-06-22T09:33:40+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=99.0
+2025-06-22T09:38:16+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=65.0
+2025-06-22T09:53:15+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=99.9
+2025-06-22T10:28:00+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=110.3
+2025-06-22T10:43:38+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=164.3
+2025-06-22T13:11:30+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=59.0
+2025-06-22T13:19:36+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=111.3
+2025-06-22T13:23:49+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=67.3
+2025-06-22T14:00:25+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=64.5
+2025-06-22T16:25:01+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=99.6
+2025-06-22T17:18:08+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=84.1
+2025-06-22T17:43:31+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=139.6
+2025-06-22T17:54:58+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=169.4
+2025-06-22T18:52:37+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=112.3
+2025-06-22T19:52:00+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=34.2
+2025-06-22T20:03:09+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=64.5
+2025-06-22T20:57:45+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=73.1
+2025-06-22T22:47:30+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=104.3
+2025-06-22T23:19:27+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=95.8
+2025-06-22T23:30:24+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=77.5
+2025-06-22T23:35:17+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=86.9
+2025-06-23T02:19:40+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=73.4
+2025-06-23T03:25:21+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=48.4
+2025-06-23T03:59:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=125.7
+2025-06-23T04:33:55+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=124.1
+2025-06-23T04:52:48+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=84.9
+2025-06-23T04:58:39+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=122.4
+2025-06-23T05:18:52+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=110.4
+2025-06-23T06:23:11+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=53.0
+2025-06-23T07:03:03+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=63.9
+2025-06-23T07:41:05+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=111.5
+2025-06-23T07:54:13+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=153.1
+2025-06-23T08:45:13+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=67.8
+2025-06-23T09:11:47+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=116.8
+2025-06-23T09:53:46+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=129.0
+2025-06-23T10:03:28+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=147.4
+2025-06-23T10:04:28+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=127.7
+2025-06-23T10:22:31+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=103.3
+2025-06-23T11:23:32+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=128.6
+2025-06-23T13:02:36+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=134.1
+2025-06-23T14:33:04+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=71.2
+2025-06-23T15:56:08+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=127.4
+2025-06-23T16:21:16+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=131.3
+2025-06-23T16:49:23+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=114.6
+2025-06-23T17:03:43+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=155.0
+2025-06-23T17:26:16+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=135.0
+2025-06-23T18:55:51+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=90.7
+2025-06-23T19:06:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=150.9
+2025-06-23T20:59:11+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=110.2
+2025-06-23T21:18:18+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=59.9
+2025-06-23T22:03:25+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=140.2
+2025-06-23T23:15:36+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=60.6
+2025-06-23T23:50:54+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=99.5
+2025-06-23T23:53:29+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=80.1
+2025-06-24T03:29:56+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=85.3
+2025-06-24T04:02:23+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=150.4
+2025-06-24T04:57:54+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=97.2
+2025-06-24T06:22:30+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=177.2
+2025-06-24T06:44:04+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=110.5
+2025-06-24T07:05:45+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=118.9
+2025-06-24T08:26:28+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=92.2
+2025-06-24T08:29:20+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=63.5
+2025-06-24T08:56:13+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=86.2
+2025-06-24T09:06:27+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=72.3
+2025-06-24T11:14:04+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=91.5
+2025-06-24T11:35:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=127.7
+2025-06-24T12:44:12+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=121.0
+2025-06-24T13:16:28+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=81.2
+2025-06-24T15:17:38+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=35.9
+2025-06-24T15:22:20+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=80.1
+2025-06-24T19:50:32+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=111.3
+2025-06-24T20:09:54+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=82.9
+2025-06-24T20:57:43+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=188.4
+2025-06-24T21:10:12+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=85.0
+2025-06-24T21:18:37+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=154.0
+2025-06-24T21:33:50+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=143.6
+2025-06-24T21:44:12+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=82.9
+2025-06-24T22:13:42+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=106.8
+2025-06-24T23:20:20+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=153.7
+2025-06-25T00:56:07+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=155.4
+2025-06-25T01:16:43+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=66.5
+2025-06-25T01:35:21+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=153.1
+2025-06-25T05:04:49+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=124.9
+2025-06-25T05:28:39+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=113.1
+2025-06-25T05:46:39+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=85.9
+2025-06-25T05:59:35+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=112.1
+2025-06-25T06:49:38+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=132.8
+2025-06-25T06:55:49+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=31.0
+2025-06-25T07:02:33+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=131.0
+2025-06-25T07:21:00+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=126.5
+2025-06-25T07:46:33+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=138.2
+2025-06-25T09:17:32+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=127.2
+2025-06-25T09:32:41+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=85.4
+2025-06-25T10:21:56+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=53.7
+2025-06-25T10:25:06+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=181.0
+2025-06-25T11:04:51+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=156.0
+2025-06-25T11:33:12+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=126.4
+2025-06-25T11:55:25+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=174.1
+2025-06-25T12:02:05+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=88.5
+2025-06-25T12:21:58+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=46.3
+2025-06-25T13:40:51+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=129.9
+2025-06-25T14:02:20+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=143.5
+2025-06-25T14:14:49+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=85.6
+2025-06-25T14:54:22+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=155.3
+2025-06-25T15:31:27+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=75.9
+2025-06-25T17:25:25+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=108.4
+2025-06-25T18:21:29+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=101.3
+2025-06-25T19:38:31+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=109.3
+2025-06-25T19:41:26+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=80.2
+2025-06-25T20:17:48+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=129.9
+2025-06-25T20:21:57+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=107.2
+2025-06-25T21:21:24+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=78.7
+2025-06-25T23:09:10+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=83.3
+2025-06-25T23:18:57+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=54.7
+2025-06-26T00:04:52+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=66.2
+2025-06-26T01:18:46+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=136.7
+2025-06-26T02:19:57+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=80.6
+2025-06-26T03:21:03+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=136.4
+2025-06-26T06:14:58+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=85.0
+2025-06-26T07:10:12+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=50.2
+2025-06-26T07:56:04+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=83.8
+2025-06-26T09:06:10+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=29.2
+2025-06-26T09:12:52+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=109.4
+2025-06-26T09:38:51+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=155.6
+2025-06-26T10:12:53+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=71.0
+2025-06-26T16:07:44+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=102.9
+2025-06-26T16:46:11+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=68.9
+2025-06-26T18:25:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=141.1
+2025-06-26T20:25:39+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=73.9
+2025-06-26T20:26:23+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=83.9
+2025-06-26T20:41:37+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=79.0
+2025-06-26T21:31:10+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=111.6
+2025-06-26T22:03:14+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=57.2
+2025-06-26T22:11:34+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=160.9
+2025-06-26T23:22:54+00:00 [1] [Warning] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=106.5
+2025-06-26T23:40:48+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=79.8
+2025-06-27T00:23:02+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=44.3
+2025-06-27T00:42:37+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=70.4
+2025-06-27T02:04:10+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=83.7
+2025-06-27T03:12:33+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=105.7
+2025-06-27T04:55:38+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=98.7
+2025-06-27T05:24:05+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.6
+2025-06-27T05:53:47+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=87.2
+2025-06-27T07:29:23+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=67.7
+2025-06-27T08:02:24+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=46.1
+2025-06-27T08:28:15+00:00 [1] [Error] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVHWERROR WFS_ERR_HARDWARE_ERROR latency_ms=48.1
+2025-06-27T08:41:21+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=82.5
+2025-06-27T09:01:12+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=69.5
+2025-06-27T10:13:19+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=104.9
+2025-06-27T11:06:22+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.1
+2025-06-27T11:47:25+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=69.5
+2025-06-27T13:11:52+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=27.4
+2025-06-27T13:22:39+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=165.8
+2025-06-27T13:31:21+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=90.4
+2025-06-27T13:50:11+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=98.6
+2025-06-27T14:23:26+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=109.9
+2025-06-27T16:35:30+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=93.3
+2025-06-27T17:26:30+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=152.1
+2025-06-27T18:15:31+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=182.9
+2025-06-27T19:41:12+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=155.1
+2025-06-27T19:46:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=183.8
+2025-06-27T19:54:47+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=62.5
+2025-06-27T21:13:33+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=77.6
+2025-06-27T21:19:32+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=92.8
+2025-06-27T22:01:19+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=164.2
+2025-06-27T22:24:59+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=67.3
+2025-06-27T22:26:06+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=187.9
+2025-06-27T22:33:21+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=80.7
+2025-06-27T23:23:32+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=135.0
+2025-06-28T00:28:34+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=96.6
+2025-06-28T01:03:59+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=66.7
+2025-06-28T02:52:30+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=135.0
+2025-06-28T02:53:16+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=114.6
+2025-06-28T04:08:38+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=88.3
+2025-06-28T04:17:39+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=166.1
+2025-06-28T04:35:36+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=123.7
+2025-06-28T04:52:30+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=182.8
+2025-06-28T04:58:40+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=53.7
+2025-06-28T05:37:25+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=103.5
+2025-06-28T05:40:23+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=75.7
+2025-06-28T06:54:55+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=80.1
+2025-06-28T07:52:37+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=123.9
+2025-06-28T08:15:06+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=138.2
+2025-06-28T08:39:07+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=111.9
+2025-06-28T09:50:05+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=59.5
+2025-06-28T09:58:31+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=95.1
+2025-06-28T10:08:12+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=139.0
+2025-06-28T10:30:35+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=141.2
+2025-06-28T10:53:00+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=100.1
+2025-06-28T10:57:43+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=116.2
+2025-06-28T13:11:22+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=124.1
+2025-06-28T14:37:11+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=71.4
+2025-06-28T17:40:34+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=146.5
+2025-06-28T19:04:50+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=109.1
+2025-06-28T19:09:29+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=91.7
+2025-06-28T19:47:24+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=109.2
+2025-06-28T20:50:56+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=102.7
+2025-06-28T21:39:50+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=83.6
+2025-06-28T23:17:53+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=77.9
+2025-06-28T23:41:22+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=115.6
+2025-06-28T23:50:46+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=98.8
+2025-06-28T23:53:58+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=144.1
+2025-06-29T00:30:56+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=76.1
+2025-06-29T00:47:43+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=161.0
+2025-06-29T01:08:20+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=120.6
+2025-06-29T03:12:58+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=89.4
+2025-06-29T03:55:32+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=127.7
+2025-06-29T04:04:27+00:00 [1] [Warning] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE WFS_PTR_PAPERLOW latency_ms=78.8
+2025-06-29T04:23:25+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=128.9
+2025-06-29T05:08:06+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=124.2
+2025-06-29T05:41:39+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=96.6
+2025-06-29T06:28:28+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=101.0
+2025-06-29T10:18:36+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=68.0
+2025-06-29T11:33:55+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=73.1
+2025-06-29T12:47:06+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=107.6
+2025-06-29T12:49:29+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=201.0
+2025-06-29T13:03:02+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=155.4
+2025-06-29T13:28:42+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=115.8
+2025-06-29T15:36:49+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=85.3
+2025-06-29T16:07:14+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=153.7
+2025-06-29T16:30:22+00:00 [1] [Error] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVHWERROR WFS_ERR_CDM_CASHUNITERROR latency_ms=194.6
+2025-06-29T17:23:02+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=115.5
+2025-06-29T19:47:56+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=54.0
+2025-06-29T20:04:45+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=128.4
+2025-06-29T20:23:46+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=63.0
+2025-06-29T20:45:52+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=41.2
+2025-06-29T21:49:06+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=138.5
+2025-06-29T21:49:56+00:00 [1] [Warning] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=142.6
+2025-06-29T23:30:21+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=96.8
+2025-06-29T23:51:32+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=165.5
+2025-06-30T00:26:56+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=67.4
+2025-06-30T01:03:08+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=78.9
+2025-06-30T01:06:50+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=167.4
+2025-06-30T01:22:11+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=109.9
+2025-06-30T01:42:30+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=91.9
+2025-06-30T02:28:17+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=106.9
+2025-06-30T02:39:27+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=129.8
+2025-06-30T02:44:27+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=111.5
+2025-06-30T02:47:28+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=91.5
+2025-06-30T03:37:13+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=80.7
+2025-06-30T04:39:43+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=91.7
+2025-06-30T04:40:15+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=87.9
+2025-06-30T05:22:50+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=92.3
+2025-06-30T05:27:40+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=156.8
+2025-06-30T05:51:24+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=63.9
+2025-06-30T06:29:32+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=78.5
+2025-06-30T08:04:59+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=111.5
+2025-06-30T08:16:55+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=148.0
+2025-06-30T09:05:01+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=73.3
+2025-06-30T10:29:46+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=39.8
+2025-06-30T11:27:20+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=87.6
+2025-06-30T11:36:21+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=106.5
+2025-06-30T11:52:17+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=106.8
+2025-06-30T12:05:46+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=174.1
+2025-06-30T12:24:26+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=195.5
+2025-06-30T12:41:44+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=116.8
+2025-06-30T13:17:57+00:00 [1] [Error] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVHWERROR WFS_ERR_PTR_PAPEROUT latency_ms=62.1
+2025-06-30T15:13:19+00:00 [1] [Error] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVHWERROR WFS_ERR_IDC_MEDIAJAM latency_ms=72.3
+2025-06-30T16:57:00+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=157.0
+2025-06-30T17:07:36+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=119.0
+2025-06-30T17:46:35+00:00 [1] [Warning] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=157.0
+2025-06-30T18:34:36+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=117.8
+2025-06-30T18:59:13+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=78.1
+2025-06-30T19:51:39+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=45.9
+2025-06-30T20:11:08+00:00 [1] [Info] terminal_uid=600015 device_id=pin_1 pinpad WFS_INF_PIN_STATUS WFS_PIN_DEVONLINE  latency_ms=114.3
+2025-06-30T20:33:44+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=95.0
+2025-06-30T20:58:43+00:00 [1] [Info] terminal_uid=600015 device_id=ptr_1 receipt_printer WFS_INF_PTR_STATUS WFS_PTR_DEVONLINE  latency_ms=75.3
+2025-06-30T22:38:45+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=175.1
+2025-06-30T23:03:45+00:00 [1] [Info] terminal_uid=600015 device_id=idc_1 card_reader WFS_INF_IDC_STATUS WFS_IDC_DEVONLINE  latency_ms=75.9
+2025-06-30T23:56:29+00:00 [1] [Info] terminal_uid=600015 device_id=cdm_1 cash_dispenser WFS_INF_CDM_STATUS WFS_CDM_DEVONLINE  latency_ms=154.9
